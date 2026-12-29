@@ -1,3 +1,5 @@
+![Image Encryption Tool](assets/Image-encryption-tool.jpg)
+
 # Image Encryption Tool
 
 A Python program that encrypts and decrypts images using a key-based mathematical operation on pixels, built with Pillow and NumPy.
