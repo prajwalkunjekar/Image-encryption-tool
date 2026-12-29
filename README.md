@@ -1,18 +1,69 @@
-# Image Encryption Tool
+<div align="center">
 
-The Image Encryption Tool is a Python program that allows users to encrypt and decrypt images using a simple mathematical operation with a key. This tool can be used to protect sensitive images by encrypting them before transmission or storage.
+# 🖼️ IMAGE ENCRYPTION TOOL
 
-## Features
+```text
+$ python Task2.py
+[+] input     : image file (JPG / PNG / BMP)
+[+] key       : user-defined
+[+] operation : pixel-level transform
+[+] output    : encrypted_image.png
+```
 
-- **Encryption:** Encrypts images using a specified key, making them unreadable without decryption.
-- **Decryption:** Decrypts previously encrypted images using the same key.
-- **Key-based Security:** Uses a key to encrypt and decrypt images, providing a level of security against unauthorized access.
-- **Support for Various Image Formats:** Supports common image formats such as JPEG, PNG, and BMP.
+**Hide an image inside mathematics.**
+Every pixel transformed with your key — unreadable without it.
 
-## Usage
+</div>
 
-1. Run the `image_encryption_tool.py` script using Python.
-2. Choose whether you want to encrypt or decrypt an image by entering 'e' for encryption, 'd' for decryption, or 'q' to quit.
-3. If encrypting, enter the encryption key and the location or URL of the image you want to encrypt.
-4. If decrypting, enter the decryption key and the location of the encrypted image.
-5. The program will encrypt or decrypt the image and save the result in the same directory as the original image.
+---
+
+## `> what_it_does`
+
+- **Encrypt** an image pixel-by-pixel using a numeric key
+- **Decrypt** it back with the same key
+- Works on common formats: JPEG, PNG, BMP
+- Built on Pillow + NumPy array operations
+
+## `> how_it_works`
+
+```text
+image -> NumPy pixel array -> key-based math on every pixel
+      -> scrambled image    -> reverse math with key -> original
+```
+
+## `> run_it`
+
+```bash
+pip install Pillow numpy
+python Task2.py
+```
+
+Choose `e` to encrypt, `d` to decrypt, `q` to quit.
+
+## `> stack`
+
+```text
+language  : Python 3
+libraries : Pillow, NumPy
+concept   : pixel manipulation, key-based transformation
+origin    : Prodigy InfoTech cybersecurity internship task
+```
+
+## `> scope`
+
+```text
+mode : EDUCATIONAL
+```
+
+A learning project in image security. Production systems use
+authenticated encryption (AES-GCM) — this shows the principle.
+
+---
+
+<div align="center">
+
+```text
+IMAGE ENCRYPTION :: every pixel, locked
+```
+
+</div>
